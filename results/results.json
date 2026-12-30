@@ -1,0 +1,406 @@
+{
+  "chosen_on_validation": {
+    "C": 0.01,
+    "calibrator": "isotonic",
+    "threshold": null,
+    "target_precision": 0.8,
+    "cross_fitted_brier": {
+      "none": 0.05340154333153268,
+      "sigmoid": 0.052269816879897534,
+      "isotonic": 0.052189154992526215
+    },
+    "sweep": [
+      {
+        "threshold": 0.3,
+        "suggestions": 364,
+        "precision": 0.5082417582417582,
+        "coverage": 0.7811158798283262
+      },
+      {
+        "threshold": 0.35,
+        "suggestions": 315,
+        "precision": 0.5142857142857142,
+        "coverage": 0.6759656652360515
+      },
+      {
+        "threshold": 0.4,
+        "suggestions": 230,
+        "precision": 0.591304347826087,
+        "coverage": 0.49356223175965663
+      },
+      {
+        "threshold": 0.45,
+        "suggestions": 197,
+        "precision": 0.5939086294416244,
+        "coverage": 0.4227467811158798
+      },
+      {
+        "threshold": 0.5,
+        "suggestions": 109,
+        "precision": 0.7155963302752294,
+        "coverage": 0.23390557939914164
+      },
+      {
+        "threshold": 0.55,
+        "suggestions": 99,
+        "precision": 0.7575757575757576,
+        "coverage": 0.21244635193133046
+      },
+      {
+        "threshold": 0.6,
+        "suggestions": 99,
+        "precision": 0.7575757575757576,
+        "coverage": 0.21244635193133046
+      },
+      {
+        "threshold": 0.65,
+        "suggestions": 86,
+        "precision": 0.7325581395348837,
+        "coverage": 0.18454935622317598
+      },
+      {
+        "threshold": 0.7,
+        "suggestions": 85,
+        "precision": 0.7294117647058823,
+        "coverage": 0.18240343347639484
+      },
+      {
+        "threshold": 0.75,
+        "suggestions": 43,
+        "precision": 0.7441860465116279,
+        "coverage": 0.09227467811158799
+      },
+      {
+        "threshold": 0.8,
+        "suggestions": 25,
+        "precision": 0.84,
+        "coverage": 0.0536480686695279
+      },
+      {
+        "threshold": 0.85,
+        "suggestions": 13,
+        "precision": 0.8461538461538461,
+        "coverage": 0.027896995708154508
+      },
+      {
+        "threshold": 0.9,
+        "suggestions": 10,
+        "precision": 0.9,
+        "coverage": 0.02145922746781116
+      },
+      {
+        "threshold": 0.95,
+        "suggestions": 9,
+        "precision": 0.8888888888888888,
+        "coverage": 0.019313304721030045
+      }
+    ]
+  },
+  "test": {
+    "queries": 942,
+    "modules": 41,
+    "target_in_pool": 0.7696390658174098,
+    "top1_model": 0.42462845010615713,
+    "top1_model_interval": [
+      0.3915567860544742,
+      0.44835428093834606
+    ],
+    "baselines": {
+      "bm25": {
+        "top1": 0.33970276008492567,
+        "interval": [
+          0.3032762762762763,
+          0.3700035787321063
+        ],
+        "model_gain": 0.08492569002123142,
+        "model_gain_interval": [
+          0.057424743005650196,
+          0.10984270709722169
+        ]
+      },
+      "trigram": {
+        "top1": 0.3991507430997877,
+        "interval": [
+          0.369251607382765,
+          0.42083987520128824
+        ],
+        "model_gain": 0.025477707006369428,
+        "model_gain_interval": [
+          0.014530743909836085,
+          0.035250612482755336
+        ]
+      },
+      "untrained_sum": {
+        "top1": 0.40658174097664546,
+        "interval": [
+          0.3686908108601188,
+          0.4383348853868195
+        ],
+        "model_gain": 0.018046709129511677,
+        "model_gain_interval": [
+          -0.003528397193836462,
+          0.03764781311266754
+        ]
+      }
+    },
+    "auc": 0.8725626697864408,
+    "brier": 0.05330693676912861,
+    "ece_all_candidates": 0.019041782682978594,
+    "ece_top_suggestions": 0.07289911119190468,
+    "top_suggestion_mean_confidence": 0.4780379185091341,
+    "reliability": [
+      {
+        "bin": "0.0-0.1",
+        "n": 7154,
+        "predicted": 0.031835762090110034,
+        "observed": 0.02236511042773274
+      },
+      {
+        "bin": "0.1-0.2",
+        "n": 1255,
+        "predicted": 0.12363595982259638,
+        "observed": 0.11872509960159362
+      },
+      {
+        "bin": "0.2-0.3",
+        "n": 1,
+        "predicted": 0.21206161588278355,
+        "observed": 0.0
+      },
+      {
+        "bin": "0.3-0.4",
+        "n": 455,
+        "predicted": 0.3461125780951981,
+        "observed": 0.22417582417582418
+      },
+      {
+        "bin": "0.4-0.5",
+        "n": 241,
+        "predicted": 0.45546539377443795,
+        "observed": 0.3983402489626556
+      },
+      {
+        "bin": "0.5-0.6",
+        "n": 5,
+        "predicted": 0.5396240086913009,
+        "observed": 1.0
+      },
+      {
+        "bin": "0.6-0.7",
+        "n": 5,
+        "predicted": 0.6,
+        "observed": 0.6
+      },
+      {
+        "bin": "0.7-0.8",
+        "n": 182,
+        "predicted": 0.7314569344495646,
+        "observed": 0.6208791208791209
+      },
+      {
+        "bin": "0.8-0.9",
+        "n": 60,
+        "predicted": 0.811821972012931,
+        "observed": 0.8
+      },
+      {
+        "bin": "0.9-1.0",
+        "n": 62,
+        "predicted": 0.9977518775431479,
+        "observed": 0.7903225806451613
+      }
+    ],
+    "sweep_exploratory": [
+      {
+        "threshold": 0.3,
+        "suggestions": 769,
+        "precision": 0.47724317295188556,
+        "coverage": 0.8163481953290871,
+        "interval": [
+          0.4391300336916413,
+          0.5019034129641131
+        ]
+      },
+      {
+        "threshold": 0.35,
+        "suggestions": 645,
+        "precision": 0.5317829457364341,
+        "coverage": 0.6847133757961783,
+        "interval": [
+          0.49478989913273,
+          0.5657928098644176
+        ]
+      },
+      {
+        "threshold": 0.4,
+        "suggestions": 509,
+        "precision": 0.5893909626719057,
+        "coverage": 0.5403397027600849,
+        "interval": [
+          0.552693902768112,
+          0.6416805555555555
+        ]
+      },
+      {
+        "threshold": 0.45,
+        "suggestions": 509,
+        "precision": 0.5893909626719057,
+        "coverage": 0.5403397027600849,
+        "interval": [
+          0.552693902768112,
+          0.6416805555555555
+        ]
+      },
+      {
+        "threshold": 0.5,
+        "suggestions": 302,
+        "precision": 0.7119205298013245,
+        "coverage": 0.3205944798301486,
+        "interval": [
+          0.6713601945937464,
+          0.7624146089802889
+        ]
+      },
+      {
+        "threshold": 0.55,
+        "suggestions": 298,
+        "precision": 0.7080536912751678,
+        "coverage": 0.31634819532908703,
+        "interval": [
+          0.6676575203252033,
+          0.7569519927536231
+        ]
+      },
+      {
+        "threshold": 0.6,
+        "suggestions": 297,
+        "precision": 0.7070707070707071,
+        "coverage": 0.31528662420382164,
+        "interval": [
+          0.6653781755196304,
+          0.7574906354691499
+        ]
+      },
+      {
+        "threshold": 0.65,
+        "suggestions": 292,
+        "precision": 0.708904109589041,
+        "coverage": 0.3099787685774947,
+        "interval": [
+          0.6680150082236842,
+          0.7569060840173828
+        ]
+      },
+      {
+        "threshold": 0.7,
+        "suggestions": 292,
+        "precision": 0.708904109589041,
+        "coverage": 0.3099787685774947,
+        "interval": [
+          0.6680150082236842,
+          0.7569060840173828
+        ]
+      },
+      {
+        "threshold": 0.75,
+        "suggestions": 121,
+        "precision": 0.7851239669421488,
+        "coverage": 0.12845010615711253,
+        "interval": [
+          0.7192982456140351,
+          0.8437571674311927
+        ]
+      },
+      {
+        "threshold": 0.8,
+        "suggestions": 120,
+        "precision": 0.7916666666666666,
+        "coverage": 0.12738853503184713,
+        "interval": [
+          0.7192982456140351,
+          0.85
+        ]
+      },
+      {
+        "threshold": 0.85,
+        "suggestions": 64,
+        "precision": 0.78125,
+        "coverage": 0.06794055201698514,
+        "interval": [
+          0.6756669006669006,
+          0.8525017076502729
+        ]
+      },
+      {
+        "threshold": 0.9,
+        "suggestions": 62,
+        "precision": 0.7903225806451613,
+        "coverage": 0.06581740976645435,
+        "interval": [
+          0.6756669006669006,
+          0.8677776768685859
+        ]
+      },
+      {
+        "threshold": 0.95,
+        "suggestions": 60,
+        "precision": 0.7833333333333333,
+        "coverage": 0.06369426751592357,
+        "interval": [
+          0.6511337209302326,
+          0.864406779661017
+        ]
+      }
+    ],
+    "errors": {
+      "wrong": 542,
+      "not_in_pool": 217,
+      "outranked": 325,
+      "outranked_by_same_module": 213,
+      "outranked_by_same_name": 17
+    }
+  },
+  "coefficients": {
+    "body_bm25": 0.06711782813948268,
+    "name_bm25": 0.23963234503435485,
+    "trigram_similarity": 0.35002872275663516,
+    "body_vs_top": 0.05941374438594676,
+    "name_vs_top": -0.09869888093155367,
+    "trigram_vs_top": 0.5850793816447639,
+    "body_reciprocal_rank": 0.2958910493832979,
+    "trigram_reciprocal_rank": 0.3701529362519493,
+    "query_words_in_name": 0.06821351198507813,
+    "query_words_in_body": 0.04327584979772362,
+    "name_words_in_query": -0.0466914858914405,
+    "log_code_length": 0.20218117901292287,
+    "is_private": 0.009127079006056155
+  },
+  "negative_control_shuffled_labels": {
+    "repeats": 50,
+    "top1_mean": 0.11036093418259024,
+    "top1_min": 0.0074309978768577496,
+    "top1_max": 0.38110403397027603,
+    "auc_mean": 0.45614569768594704
+  },
+  "data": {
+    "python": "3.13.9",
+    "queries_with_every_name_word": 0.24605385329619314,
+    "splits": {
+      "train": {
+        "modules": 64,
+        "queries": 1823,
+        "candidate_rows": 18230
+      },
+      "validation": {
+        "modules": 35,
+        "queries": 466,
+        "candidate_rows": 4660
+      },
+      "test": {
+        "modules": 41,
+        "queries": 942,
+        "candidate_rows": 9420
+      }
+    }
+  }
+}
